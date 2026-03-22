@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Yerba",
+    "description": "Yerba de 1kg",
+    "code": "Y001",
+    "price": 250,
+    "stock": 10,
+    "category": "Almacen",
+    "status": true,
+    "image": "Yerba-baldo-500gr.png"
+  },
+  {
+    "id": 2,
+    "title": "Azucar",
+    "description": "Azucar de 1kg",
+    "code": "A001",
+    "price": 180,
+    "stock": 15,
+    "category": "Almacen",
+    "status": true
+  }
+]

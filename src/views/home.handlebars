@@ -1,0 +1,23 @@
+<h1>Lista de productos</h1>
+
+{{#if products.length}}
+  <ul>
+    {{#each products}}
+      <li>
+        <strong>{{title}}</strong><br>
+
+        {{#if image}}
+          <img src="/uploads/{{image}}" width="100" alt="{{title}}"><br>
+        {{else}}
+          <p>Sin imagen</p>
+        {{/if}}
+
+        Precio: {{formatPrice price}}<br>
+        Stock: {{stock}}<br>
+        Estado: {{formatStatus status}}
+      </li>
+    {{/each}}
+  </ul>
+{{else}}
+  <p>No hay productos cargados.</p>
+{{/if}}

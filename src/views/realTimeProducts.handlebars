@@ -1,0 +1,26 @@
+<h2>Vista de productos en tiempo real</h2>
+
+{{#if products.length}}
+  <ul>
+    {{#each products}}
+      <li>
+        <strong>{{title}}</strong><br>
+
+        {{#if image}}
+          <img src="/uploads/{{image}}" width="100" alt="{{title}}"><br>
+        {{else}}
+          <p>Sin imagen</p>
+        {{/if}}
+
+        Descripción: {{description}}<br>
+        Código: {{code}}<br>
+        Precio: {{formatPrice price}}<br>
+        Stock: {{stock}}<br>
+        Categoría: {{category}}<br>
+        Estado: {{formatStatus status}}
+      </li>
+    {{/each}}
+  </ul>
+{{else}}
+  <p>No hay productos cargados.</p>
+{{/if}}
